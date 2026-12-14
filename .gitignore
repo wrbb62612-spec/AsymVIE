@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+/checkpoints/
+/datasets/
+/outputs/
+*.safetensors
+*.pt
+*.pth
+*.ckpt
